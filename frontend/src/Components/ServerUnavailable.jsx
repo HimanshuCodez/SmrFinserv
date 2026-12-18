@@ -18,17 +18,6 @@ export default function ServerUnavailable() {
         <h1 id="server-unavailable-title" className="text-3xl font-bold tracking-tight sm:text-4xl">
           Server is unreachable
         </h1>
-        <p className="mt-4 text-base leading-7 text-slate-600">
-          We&apos;re making some updates to our website and admin portal.
-          Please try again shortly.
-        </p>
-        <button
-          type="button"
-          onClick={() => window.location.reload()}
-          className="mt-8 rounded-lg bg-blue-900 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-blue-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-900"
-        >
-          Try again
-        </button>
       </section>
     </main>
   );
