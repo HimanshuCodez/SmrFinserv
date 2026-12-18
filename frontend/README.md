@@ -1,5 +1,11 @@
 # React + Vite
 
+## Temporary maintenance screen
+
+Maintenance mode is currently enabled in `src/config/maintenance.js`. Every URL, including the public website and `/admin/*`, shows "Server is unreachable" while updates are in progress. The normal app is loaded only when maintenance mode is disabled, so its Firebase connections and data requests do not start during maintenance.
+
+Set `MAINTENANCE_MODE` to `false` in that file, then rebuild and redeploy to restore the website and admin portal. Set it to `true` and redeploy for future maintenance. This switch also applies locally; disable it locally to preview your updates. Deploy the frontend build to make the maintenance screen visible on the live website.
+
 ## User permissions
 
 Create User now saves an explicit `permissions` array instead of choosing a fixed account type. Select the dashboard sections and record actions the user needs. An optional advisor profile link retains record ownership and scopes Find Data to that advisor or sub-advisor. Advisor Data explicitly grants access to all advisor profiles and their clients.
