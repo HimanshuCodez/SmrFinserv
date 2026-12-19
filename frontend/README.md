@@ -2,7 +2,7 @@
 
 ## Temporary maintenance screen
 
-Maintenance mode is currently enabled in `src/config/maintenance.js`. Every URL, including the public website and `/admin/*`, shows "Server is unreachable" while updates are in progress. The normal app is loaded only when maintenance mode is disabled, so its Firebase connections and data requests do not start during maintenance.
+Maintenance mode is currently disabled in `src/config/maintenance.js`, so the public website and admin portal load normally. When enabled, every URL, including `/admin/*`, shows "Server is unreachable" while updates are in progress. The normal app is loaded only when maintenance mode is disabled, so its Firebase connections and data requests do not start during maintenance.
 
 Set `MAINTENANCE_MODE` to `false` in that file, then rebuild and redeploy to restore the website and admin portal. Set it to `true` and redeploy for future maintenance. This switch also applies locally; disable it locally to preview your updates. Deploy the frontend build to make the maintenance screen visible on the live website.
 
